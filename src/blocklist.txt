@@ -61,6 +61,7 @@ company-target.com
 content-loader.com
 bh.contextweb.com
 coremetrics.com
+cricketleaf.com
 bidder.criteo.com
 cas.criteo.com
 rtax.criteo.com
@@ -154,6 +155,7 @@ a.tribalfusion.com
 tynt.com
 api.unthem.com
 ad.jp.ap.valuecommerce.com
+wikia-services.com
 ads.yahoo.com
 opus.analytics.yahoo.com
 jill.fc.yahoo.com
@@ -165,6 +167,7 @@ yahoolock.com
 zemanta.com
 red.st-hatena.com/ad?
 adtrafficquality.google
+ad.gt
 webantenna.info
 sync.1rx.io
 ads.avocet.io
@@ -174,6 +177,7 @@ sync-tag.karte.io
 api16-log-sg.pangle-b.io
 ether-pack-sg.pangle.io
 privacymanager.io
+rapidedge.io
 ly.my.sentry.io
 adingo.jp
 sh.adingo.jp
@@ -260,6 +264,7 @@ sch.line.me
 clarity.ms
 2o7.net
 accesstrade.net
+ad-delivery.net
 ads-pixiv.net
 adsafety.net
 bidswitch.net
