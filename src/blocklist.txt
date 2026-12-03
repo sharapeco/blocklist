@@ -102,6 +102,7 @@ js-sec.indexww.com
 insiad.com
 insteadphooey.com
 match.justpremium.com
+jwpsrv.com
 ladsp.com
 ch-news.line-apps.com
 ci.line-apps.com
@@ -291,6 +292,7 @@ ziyu.net
 epdg.epc.mnc003.mcc440.pub.3gppnetwork.org
 adsrvr.org
 ads.optyczne.pl
+asterspace.pro
 adap.tv
 teads.tv
 a.teads.tv
