@@ -69,7 +69,6 @@ cdn.cxense.com
 scdn.cxense.com
 cxpublic.com
 deliverimp.com
-digitaloceanspaces.com
 domdex.com
 secure.eloqua.com
 error-report.com
