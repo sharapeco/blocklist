@@ -82,6 +82,7 @@ adchk.fivecdm.com
 bc2.fivecdm.com
 cdn.fivecdm.com
 er.fivecdm.com
+coin.funnyaster.com
 player.gliacloud.com
 adservice.google.com
 fundingchoicesmessages.google.com
